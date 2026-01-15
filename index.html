@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiona - Networking Student</title>
+    <link rel="stylesheet" href="f/f.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Canvas untuk efek matrix -->
+    <canvas id="matrix"></canvas>
+
+    <!-- Button Spotify di pojok kiri atas -->
+    <div class="spotify-btn-container">
+        <button id="spotify-btn" class="spotify-btn">
+            <i class="fab fa-spotify"></i>
+        </button>
+    </div>
+
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo"> 
+            </div>
+            
+            <div class="nav-menu-desktop">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Me</a>
+                <a href="#skill" class="nav-link">Skill</a>
+                <a href="#sertifikat" class="nav-link">Sertifikat</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact Me</a>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+
+        <div class="nav-menu-mobile" id="nav-menu-mobile">
+            <a href="#home" class="nav-link mobile-link active">Home</a>
+            <a href="#about" class="nav-link mobile-link">About Me</a>
+            <a href="#skill" class="nav-link mobile-link">Skill</a>
+            <a href="#sertifikat" class="nav-link mobile-link">Sertifikat</a>
+            <a href="#gallery" class="nav-link mobile-link">Gallery</a>
+            <a href="#contact" class="nav-link mobile-link">Contact Me</a>
+        </div>
+    </nav>
+
+    <!-- Halaman Home -->
+    <section id="home" class="page active">
+        <div class="home-content">
+            <h1 id="typed-text"></h1>
+            <p class="subtitle">XI TKJ 1 — Networking Student</p>
+            <p class="tagline">"Exploring networks & building creative tech projects."</p>
+            <a href="f/cv revisi.jpeg" download="CV_Fiona_Surya_Suci_Ramadhani.jpg" class="download-btn">
+                <i class="fas fa-download"></i> Download CV
+            </a>
+        </div>
+    </section>
+
+    <!-- Halaman About Me -->
+    <section id="about" class="page">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="photo-container">
+                <div class="photo-frame">
+                    <img src="f/fio 1.png" alt="Fiona Surya Suci Ramadhani" class="profile-photo">
+                </div>
+            </div>
+            <div class="about-text">
+                <h2>Fiona Surya Suci Ramadhani</h2>
+                <p class="jurusan">XI TKJ 1 — Networking Student</p>
+                <p class="tagline">"Developing skills in networking, system administration, and technology."</p>
+                <div class="minat">
+                    <h3>Minat & Passion</h3>
+                    <ul>
+                        <li>Jaringan Komputer</li>
+                        <li>Konfigurasi dan Pemeliharaan Jaringan</li>
+                        <li>Desain Digital</li>
+                        <li>Pembelajaran Teknologi Baru</li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman Skill -->
+    <section id="skill" class="page">
+        <h2 class="section-title">Skills</h2>
+        <div class="skill-categories">
+            <div class="category" id="hardware">
+                <div class="category-header">
+                    <h3>Hardware</h3>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="skills-list">
+                    <ul>
+                        <li>Instalasi dan Pengelolaan Jaringan LAN</li>
+                        <li>Pembuatan Kabel UTP (Straight & Cross)</li>
+                        <li>Instalasi dan Penyambungan Fiber Optic</li>
+                        <li>Penggunaan Splicer untuk Fiber Optic</li>
+                        <li>Pengaturan Switch dan Router</li>
+                        <li>Pengujian Kabel Jaringan dengan LAN Tester</li>
+                        <li>Perakitan dan Troubleshooting Komputer PC</li>
+                        <li>Pemasangan dan Konfigurasi Perangkat Wireless (Access Point, Antena)</li>
+
+                    </ul>
+                </div>
+            </div>
+            <div class="category" id="software">
+                <div class="category-header">
+                    <h3>Software</h3>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="skills-list">
+                    <ul>
+                        <li>Konfigurasi Mikrotik RouterBoard melalui software</li>
+                        <li>Pengaturan Firewall menggunakan software</li>
+                        <li>Manajemen Bandwidth menggunakan software</li>
+                        <li>Virtualisasi (VMware, VirtualBox)</li>
+                        <li>Sistem Operasi (Windows, Linux)</li>
+                        <li>Pengembangan Website (HTML, CSS, JavaScript) </li>
+                        <li>Cisco Packet Tracer</li>
+                        <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+                        <li>Desain Figma</li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman Sertifikat -->
+    <section id="sertifikat" class="page">
+        <h2 class="section-title">Sertifikat</h2>
+        <div class="certificates">
+            <div class="certificate">
+                <img src="f/fortinet cyber.jpg" alt="Sertifikat 1">
+                <p>Technical introduction to cybersecurity 1.0</p>
+
+            </div>
+            <div class="certificate">
+                <img src="f/fortinet cyber 02.jpg" alt="Sertifikat 2">
+                <p>Getting started cybersecurity 2.0</p>
+
+            </div>
+            <div class="certificate">
+                <img src="f/fortinet landscape2.jpg" alt="Sertifikat 3">
+                <p>Technical introduction to cybersecurity 1.0</p>
+
+            </div>
+            <div class="certificate">
+                <img src="f/sertifikat aguna network fundamental.png" alt="Sertifikat 4">
+                <p>Network Fundamental</p>
+
+            </div>
+            <div class="certificate">
+                <img src="f/sertifikat aguna vmf.png" alt="Sertifikat 5">
+                <p>Virtual machine fundamental</p>
+
+            </div>
+            <div class="certificate">
+                <img src="f/sertifikat aguna pnet.jpg" alt="Sertifikat 6">
+                <p>SimulasiJaringan dengan PNETLab</p>
+
+            </div>
+            <div class="certificate">
+               <img src="f/ccna.png" alt="Sertifikat 7">
+                <p>CCNA introduction to networks</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman Gallery -->
+    <section id="gallery" class="page">
+        <h2 class="section-title">Gallery</h2>
+        <div class="gallery-items">
+            <div class="gallery-item">
+                <img src="f/lms albee tech.jpg" alt="Praktek UTP">
+            
+            </div>
+            <div class="gallery-item">
+                <img src="f/lomba bulan bahasa.jpg" alt="Konfigurasi Router">              
+            </div>
+            <div class="gallery-item">
+                <img src="f/praktek fo.jpg" alt="LAN Tester">              
+            </div>
+            <div class="gallery-item">
+                <img src="f/praktek merakit rak .jpg" alt="Packet Tracer">
+            </div>
+            <div class="gallery-item">
+                <img src="f/foto satu keelas 1.jpeg" alt="Crimping Tool">
+            </div>
+            <div class="gallery-item">
+                <img src="f/foto 2.jpeg" alt="Server Room">
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman Contact Me -->
+    <section id="contact" class="page">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-content">
+            <div class="social-links">
+                <a href="https://wa.me/6285259946706" target="_blank" class="social-link">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <a href="https://www.instagram.com/fiona_surya21?igsh=Y2NuNjU0aHZzdHdz" target="_blank" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://github.com/fionasurya" target="_blank" class="social-link">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/fiona-surya-suci-ramadhani-84a09732b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://maps.app.goo.gl/5ge8Zu92vv9qNzmn8" target="_blank" class="social-link">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Location</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman Music -->
+    <section id="music" class="page">
+        <h2 class="section-title">My Favorite Music</h2>
+        <div class="music-player">
+            <div class="album-cover">
+                <img src="f/Icono spotify Ios14.jpg" alt="Album Cover">
+                <div class="album-info">
+                    <h3>MY<br>FAVORITE</h3>
+                    <h4>SONGS</h4>
+                    <p>Spotify Playlist</p>
+                </div>
+            </div>
+            <div class="tracks">
+                <!-- Track 1: About You - The 1975 -->
+                <div class="track">
+                    <div class="track-info">
+                        <h3>About You</h3>
+                        <p>The 1975</p>
+                        <span class="duration">5:26</span>
+                    </div>
+                    <div class="spotify-player">
+                        <iframe src="https://open.spotify.com/embed/track/1fDFHXcykq4iw8Gg7s5hG9" 
+                                width="100%" 
+                                height="80" 
+                                frameBorder="0" 
+                                allowfullscreen="" 
+                                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                                loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+                
+                <!-- Track 2: You & I - One Direction -->
+                <div class="track">
+                    <div class="track-info">
+                        <h3>You & I</h3>
+                        <p>One Direction</p>
+                        <span class="duration">3:57</span>
+                    </div>
+                    <div class="spotify-player">
+                        <iframe src="https://open.spotify.com/embed/track/2afCBiru10AFckfOa49wIa" 
+                                width="100%" 
+                                height="80" 
+                                frameBorder="0" 
+                                allowfullscreen="" 
+                                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                                loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+                
+                <!-- Track 3: Mockingbird - Eminem -->
+                <div class="track">
+                    <div class="track-info">
+                        <h3>Mockingbird</h3>
+                        <p>Eminem</p>
+                        <span class="duration">4:11</span>
+                    </div>
+                    <div class="spotify-player">
+                        <iframe src="https://open.spotify.com/embed/track/561jH07mF1jHuk7KlaeF0s" 
+                                width="100%" 
+                                height="80" 
+                                frameBorder="0" 
+                                allowfullscreen="" 
+                                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                                loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+                
+                <!-- Track 4: What You Want - Cortis (menggunakan track alternatif karena tidak ditemukan) -->
+                <div class="track">
+                    <div class="track-info">
+                        <h3>Poison</h3>
+                        <p>Rita Ora</p>
+                        <span class="duration">3:22</span>
+                    </div>
+                    <div class="spotify-player">
+                        <iframe src="https://open.spotify.com/embed/track/0a9prteLVxECPDuLR9y3cy?si=eay_ObJ2REK9WqOJQF5kGg" 
+                                width="100%" 
+                                height="80" 
+                                frameBorder="0" 
+                                allowfullscreen="" 
+                                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                                loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Fiona surya — Networking Student | SMKN 1 Nglegok</p>
+    </footer>
+
+    <script src="f/f.js"></script>
+</body>
+</html>
